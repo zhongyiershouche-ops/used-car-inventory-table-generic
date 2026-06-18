@@ -1,0 +1,4 @@
+interface:
+  display_name: "Used Car Inventory"
+  short_description: "Maintain used-car workbook records and fees."
+  default_prompt: "Update my used-car inventory workbook"
